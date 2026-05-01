@@ -3,7 +3,7 @@ class Node:
         self.data = data
         self.next = None
         self.prev = None
-
+//Este es un cambio por Julián Fumarola
 
 class ListaEnlazada:
     def __init__(self):
